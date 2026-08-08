@@ -1,36 +1,200 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Placement Tracker - Project Progress
 
-## Getting Started
+This document tracks the implementation progress of the Placement Tracker project.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Current Status
+
+**Current Phase:** Phase 1 – Foundation
+
+**Current Branch:** dev
+
+---
+
+# Phase 1 – Foundation
+
+Status: ✅ Completed
+
+## Completed
+
+- [x] Created Next.js project
+- [x] Configured TypeScript
+- [x] Installed Tailwind CSS
+- [x] Installed Shadcn UI
+- [x] Configured Prisma
+- [x] Connected PostgreSQL database
+- [x] Created folder structure
+- [x] Configured path aliases
+
+### Commit
+
+```text
+feat(core): initialize project foundation
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# Phase 2 – Authentication
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Status: 🚧 In Progress
 
-## Learn More
+## Completed
 
-To learn more about Next.js, take a look at the following resources:
+- [ ] Install Auth.js
+- [ ] Configure Prisma Adapter
+- [ ] Create User model
+- [ ] Register page
+- [ ] Login page
+- [ ] Logout functionality
+- [ ] Middleware protection
+- [ ] Password reset
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Branch
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```text
+feature/auth
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# Phase 3 – Companies
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Status: ⏳ Pending
+
+Features:
+
+- Company CRUD
+- Search companies
+- Company table
+
+---
+
+# Phase 4 – Applications
+
+Status: ⏳ Pending
+
+Features:
+
+- Create application
+- Edit application
+- Delete application
+- Search
+- Filter
+- Sort
+
+---
+
+# Phase 5 – Interviews
+
+Status: ⏳ Pending
+
+Features:
+
+- Add interview round
+- Interview feedback
+- Interview outcome
+
+---
+
+# Phase 6 – Dashboard
+
+Status: ⏳ Pending
+
+Features:
+
+- Statistics cards
+- Upcoming deadlines
+- Recent applications
+
+---
+
+# Phase 7 – Analytics
+
+Status: ⏳ Pending
+
+Features:
+
+- Applications per month
+- Status distribution
+- Conversion rates
+- Source performance
+
+---
+
+# Phase 8 – Resume Management
+
+Status: ⏳ Pending
+
+Features:
+
+- Upload resumes
+- Resume versions
+- Link resume to applications
+
+---
+
+# Phase 9 – Settings
+
+Status: ⏳ Pending
+
+Features:
+
+- Profile
+- Theme
+- Password change
+- Delete account
+
+---
+
+# Phase 10 – Polish
+
+Status: ⏳ Pending
+
+Features:
+
+- Skeleton loaders
+- Error boundaries
+- Empty states
+- Accessibility
+- Responsive design
+
+---
+
+# Phase 11 – Deployment
+
+Status: ⏳ Pending
+
+Deployment Targets:
+
+- Vercel
+- Neon PostgreSQL
+- Vercel Blob
+
+---
+
+## Notes
+
+Architecture:
+
+```text
+Frontend
+↓
+API Routes
+↓
+Services
+↓
+Repositories
+↓
+Prisma
+↓
+PostgreSQL
+```
+
+Rules:
+
+- Route handlers remain thin.
+- Business logic belongs in services.
+- Prisma access only inside repositories.
+- Build one phase at a time.
+- Keep the application working after every phase.
