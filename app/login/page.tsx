@@ -74,7 +74,7 @@ export default function LoginPage() {
         <Link href="/forgot-password">Forgot password?</Link>
       </p>
 
-      <p>Don't have an account? <Link href="/register">Register</Link></p>
+      <p>Don&apos;t have an account? <Link href="/register">Register</Link></p>
     </main>
   );
 }
